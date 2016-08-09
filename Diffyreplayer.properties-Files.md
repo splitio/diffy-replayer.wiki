@@ -24,4 +24,4 @@ PATTERN_FILE=diffyreplayer.patterns
 * The only mandatory property is _**DIFFY_URL**_. If this property is not set, Diffy Replayer is disabled.  
 * _**DIFFY_THREAD_POOL**_ caps the amount of concurrent requests that Diffy executes.
 * _**DIFFY_LOW|MEDIUM|HIGH_RATE**_ are used for the [DiffyReplayerConditions](https://github.com/splitio/diffy-replayer/blob/master/src/main/java/io/split/diffyreplayer/condition/DiffyReplayerCondition.java). More info on [this WIKI](https://github.com/splitio/diffy-replayer/wiki/DiffyReplay-Annotation).
-* _**PATTERN_FILE**_ is where the regular expressions are set. More info on this WIKI.
+* _**PATTERN_FILE**_ is where the regular expressions are set. More info on [this WIKI](https://github.com/splitio/diffy-replayer/wiki/Pattern-File).
