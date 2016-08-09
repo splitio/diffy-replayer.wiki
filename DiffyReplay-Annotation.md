@@ -1,4 +1,4 @@
-Endpoints that are annotated with this are going to be replayed by Diffy.  
+Endpoints that are annotated with _**DiffyReplay**_ are going to be replayed by Diffy.  
 
 Both classes and methods can be annotated with this. Annotations on Methods take precedence over annotations on Classes for defining which condition applies.
 
